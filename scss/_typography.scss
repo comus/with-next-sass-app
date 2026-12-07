@@ -2,13 +2,13 @@
   font-family: 'Noto Sans TC';
   font-style: normal;
   font-weight: normal;
-  src: url(https://fonts.gstatic.com/ea/notosanstc/v1/NotoSansTC-Regular.woff2) format('woff2');
+  src: url('/fonts/NotoSansTC-Regular.ttf') format('truetype');
 }
 @font-face {
   font-family: 'Noto Sans TC Bold';
   font-style: normal;
   font-weight: normal;
-  src: url(https://fonts.gstatic.com/ea/notosanstc/v1/NotoSansTC-Bold.woff2) format('woff2');
+  src: url('/fonts/NotoSansTC-Bold.ttf') format('truetype');
 }
 
 body {

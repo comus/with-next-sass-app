@@ -31,27 +31,10 @@ const headingList = [
 ]
 
 Font.register({
-  family: 'Nunito',
-  fonts: [
-    { src: 'https://fonts.gstatic.com/s/nunito/v12/XRXV3I6Li01BKofINeaE.ttf' },
-    { src: 'https://fonts.gstatic.com/s/nunito/v12/XRXW3I6Li01BKofA6sKUYevN.ttf', fontWeight: 600 },
-  ],
-})
-
-Font.register({
   family: 'Noto Sans TC',
   fonts: [
-    { src: 'https://fonts.gstatic.com/ea/notosanstc/v1/NotoSansTC-Regular.woff2' },
-    { src: 'https://fonts.gstatic.com/ea/notosanstc/v1/NotoSansTC-Bold.woff2', fontWeight: 600 },
-    // { src: 'https://fonts.gstatic.com/ea/notosanssc/v1/NotoSansSC-Regular.woff2' },
-  ],
-})
-
-Font.register({
-  family: 'Noto Sans SC',
-  fonts: [
-    // { src: 'https://fonts.gstatic.com/ea/notosanstc/v1/NotoSansTC-Regular.woff2' },
-    { src: 'https://fonts.gstatic.com/ea/notosanssc/v1/NotoSansSC-Regular.woff2' },
+    { src: '/fonts/NotoSansTC-Regular.ttf' },
+    { src: '/fonts/NotoSansTC-Bold.ttf', fontWeight: 600 },
   ],
 })
 
